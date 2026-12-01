@@ -24,7 +24,7 @@ note = "The card charges 0% p.a. on purchases."
 brand = "CommBank"
 brand_id = "25233bad-e494-ea11-a831-000d3a8842e1"
 product_id = "d34e453e721640f983c03922f567463a"
-last_updated = "2026-11-09T02:15:50.000Z"
+last_updated = "2026-12-01T02:15:41.000Z"
 
 [fees]
 annual = 120
@@ -33,6 +33,7 @@ late_payment = 0
 
 [rates]
 purchase = 0
+cash_advance = 0
 
 [limits]
 min_credit = 400

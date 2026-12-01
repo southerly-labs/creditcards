@@ -2,7 +2,7 @@ name = "Low Fee Card"
 type = "personal"
 network = "mastercard"
 first_seen = "2026-10-31"
-description = "A simple credit card with no annual card fee ($5k p.a. minimum spend applies) and up to 55 days interest?free on purchases."
+description = "A simple credit card with no annual card fee ($5k p.a. minimum spend applies) and up to 55 days interest-free on purchases."
 url = "https://www.westpac.com.au/credit-cards/low-fee/summary"
 image = "https://www.westpac.com.au/content/dam/public/open-banking/Low%20Fee%20Card_232x146_dark.jpg"
 
@@ -16,10 +16,10 @@ _tag = "Selling"
 brand = "Westpac"
 brand_id = "ffe2945b-e094-ea11-a831-000d3a8842e1"
 product_id = "CCLowFee"
-last_updated = "2026-11-29T22:40:13Z"
+last_updated = "2026-11-30T00:50:57Z"
 
 [fees]
-annual = 30
+annual = 45
 foreign_txn_pct = 3
 cash_advance_pct = 3.5
 late_payment = 20

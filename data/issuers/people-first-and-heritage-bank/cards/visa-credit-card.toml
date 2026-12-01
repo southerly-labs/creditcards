@@ -39,14 +39,14 @@ note = "The key facts sheet lists two $25 arrears administration fees under late
 brand = "People First and Heritage Bank"
 brand_id = "b111c64b-b6c9-eb11-a823-000d3a884a20"
 product_id = "ef54bfdb-5db3-4ce7-b678-25492785377a"
-last_updated = "2026-05-04T14:36:10.727Z"
+last_updated = "2026-11-30T13:35:22.803Z"
 
 [fees]
 foreign_txn_pct = 3
 
 [rates]
-purchase = 12.95
-cash_advance = 12.95
+purchase = 13.49
+cash_advance = 13.49
 interest_free_days = 62
 
 [limits]

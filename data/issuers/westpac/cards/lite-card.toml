@@ -22,10 +22,10 @@ correction_reason = "fees.late_payment = 0 from the issuer's page: \"missed paym
 brand = "Westpac"
 brand_id = "ffe2945b-e094-ea11-a831-000d3a8842e1"
 product_id = "CCLite"
-last_updated = "2026-11-29T22:40:13Z"
+last_updated = "2026-11-30T00:50:57Z"
 
 [fees]
-annual = 108
+annual = 120
 foreign_txn_pct = 0
 late_payment = 0
 

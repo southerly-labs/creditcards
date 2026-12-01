@@ -54,11 +54,12 @@ outcome = "present"
 brand = "NATIONAL AUSTRALIA BANK"
 brand_id = "25797662-e294-ea11-a831-000d3a8842e1"
 product_id = "8a47c774-0065-4850-992c-42d73253f3eb"
-last_updated = "2026-10-01T13:59:59Z"
+last_updated = "2026-11-30T13:59:59Z"
 
 [fees]
 annual = 449
 foreign_txn_pct = 3.5
+cash_advance_pct = 3.5
 late_payment = 20
 
 [rates]
