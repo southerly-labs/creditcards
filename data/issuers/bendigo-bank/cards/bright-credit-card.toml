@@ -4,7 +4,7 @@ network = "mastercard"
 first_seen = "2026-10-31"
 description = "All the security and convenience you’d expect, a low annual fee and one of the lowest interest rates around make our Bendigo Bright Credit Card the ideal card for your every day purchases. You will also receive up to 55 days interest free on purchases."
 url = "https://www.bendigobank.com.au/personal/credit-cards/check-my-eligibility/?ccproduct=bright"
-image = "https://www.bendigobank.com.au/siteassets/personal/creditcards/bendigo-bright-credit-card/promoexploretiles/highlightsection-bright.jpg"
+image = "https://bendigoadelaidebank.sharepoint.com/:i:/r/sites/Products-and-Analysis/Shared%20Documents/Consumer%20Product%20Management/Credit%20Cards/Card%20ART%20(Product%20Cloud)/2430984-Bendigo-Bright-Card-512x812px.png?d=w3818c539dab74e758c29b41e4b1cd9ea&csf=1&web=1&e=CEokJZ"
 
 [lifecycle.listing]
 _tag = "Listed"
@@ -16,7 +16,7 @@ _tag = "Selling"
 brand = "Bendigo Bank"
 brand_id = "459574b5-999d-eb11-a821-000d3a884a20"
 product_id = "aab92b58-4260-4b57-8f7f-5e448805b766"
-last_updated = "2026-10-23T01:26:50.341Z"
+last_updated = "2026-12-03T05:05:20.074Z"
 
 [fees]
 annual = 59
